@@ -1,7 +1,7 @@
 import express from 'express';
 const app = express();
 
-//import { PORT } from './config/serverConfig.js';
+import { PORT } from './config/serverConfig.js';
 
 import connect from '../config/db_config.js';
 
